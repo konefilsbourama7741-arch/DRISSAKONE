@@ -13,6 +13,9 @@ public class livre {
         this.titre = titre;
     }
 
+
+
+
     public livre(String titre) {
         this.titre = titre;
 
@@ -21,6 +24,7 @@ public class livre {
     public String getAuteur() {
         return auteur;
     }
+
 
     public void setAuteur(String auteur) {
         this.auteur = auteur;
@@ -33,5 +37,6 @@ public class livre {
     public void setIsbn(String isbn) {
         this.isbn = isbn;
     }
+
 
 }
